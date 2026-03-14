@@ -1,6 +1,6 @@
 
 import { useEffect } from "react";
-import { socket } from "./services/socket";
+import { socket } from "../services/socket";
 
 function Dashboard() {
 
